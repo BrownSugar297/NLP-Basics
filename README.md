@@ -1,4 +1,4 @@
-# Natural Language Processing (NLP) Fundamentals
+# Natural Language Processing (NLP) Fundamentals:
 
 This repository contains a collection of Jupyter Notebooks demonstrating essential techniques in Natural Language Processing (NLP). From basic text cleaning to advanced vectorization and sentiment analysis, these notebooks serve as a practical guide to handling and analyzing textual data using Python.
 
